@@ -1,0 +1,5 @@
+# SHA256 de los artefactos de la release v1.0.0
+# SHA256 of the v1.0.0 release assets
+#------------------------------------------------------------
+0ea7f0a667e0d1b8189f95a4c73aea3f40fd56ad50be9c089b5b80bdaf8805a4  sc_strategy_win_lin_v1.0.0.zip
+fec30cf5b612d7f90089e0b1eac208a6a91bf10ea1038b27301982676fe7ef2b  install_strategy.ps1
